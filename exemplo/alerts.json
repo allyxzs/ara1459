@@ -1,0 +1,16 @@
+{
+  "scenarios": [
+    {
+      "name": "CME arrival",
+      "kp": 6.3,
+      "wind_kms": 640,
+      "bz_nt": -14
+    },
+    {
+      "name": "Quiet Sun",
+      "kp": 1.7,
+      "wind_kms": 340,
+      "bz_nt": 2
+    }
+  ]
+}
